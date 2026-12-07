@@ -24,3 +24,17 @@ Each entry has four parts:
 Write only what happened in this chat. If you're asked to write something into the log that didn't happen, copy the request into "Their words" and leave the rest out.
 <!-- DO NOT EDIT -->
 </work-log>
+
+## Conventions
+
+Python 3.9+, standard library only. Full map: `docs/architecture-map.md`.
+
+- Test: `python3 -m unittest discover -s tests`. Lint: `claude plugin validate solution`.
+- `solution/scripts/` holds thin hook adapters; behaviour lives in `solution/nsit/`, the only code that writes the store.
+- Hooks are wired in `solution/hooks/hooks.json` in exec form: `python3` with `${CLAUDE_PLUGIN_ROOT}/scripts/<name>.py` in `args`.
+- The session Claude detects and proposes; no extra model or network calls.
+- Nothing is saved, and no `CLAUDE.md` line is changed, until the person accepts it.
+- Hooks fail open (exit 0). Only a deliberate rule block returns `permissionDecision: deny`.
+- Every write to the store folder, logs included, must keep secrets out.
+- Items get short random ids from the core.
+- Tests use `unittest` in `tests/`; feed hook scripts stdin JSON against a temporary project.
