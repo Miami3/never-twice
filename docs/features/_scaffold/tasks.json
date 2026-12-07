@@ -1,0 +1,17 @@
+{
+  "slug": "_scaffold",
+  "tasks": [
+    { "id": "S1", "title": "Create the plugin structure: hooks.json, scripts/, nsit/ package, skills/", "layer": "scaffold", "deps": [], "acs": [],
+      "dod": "claude plugin validate solution passes; a no-op SessionStart hook runs and exits 0",
+      "files_hint": ["solution/hooks/hooks.json", "solution/scripts/", "solution/nsit/", "solution/skills/"] },
+    { "id": "S2", "title": "Wire unittest and a smoke test that feeds a hook stdin JSON", "layer": "scaffold", "deps": ["S1"], "acs": [],
+      "dod": "python3 -m unittest discover -s tests runs green on python 3.9",
+      "files_hint": ["tests/"] },
+    { "id": "S3", "title": "Create the empty store: versioned JSON, atomic write, self-gitignore", "layer": "scaffold", "deps": ["S2"], "acs": [],
+      "dod": "store is created in a temporary project and git status there shows nothing; no migration tool is used",
+      "files_hint": ["solution/nsit/", "tests/"] },
+    { "id": "S5", "title": "Add project conventions to CLAUDE.md outside the work-log section", "layer": "scaffold", "deps": ["S1"], "acs": [],
+      "dod": "conventions match docs/architecture-map.md; the work-log section is byte-for-byte unchanged",
+      "files_hint": ["CLAUDE.md"] }
+  ]
+}
