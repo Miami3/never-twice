@@ -1,0 +1,8 @@
+- **Their words:**
+  - `/sdd:survey`
+  - Answers they picked from my multiple-choice questions (option labels as I wrote them):
+    - Detail: "Defaults, I confirm (Recommended)"
+    - Foundation: "Accept all (Recommended)"
+- **What I did:** I treated the repo as greenfield, checked the local Python and part of the Claude Code hooks docs, and proposed a foundation, which they accepted. I wrote the architecture map, three decision records and a scaffold task list, and committed each separately (`9382eca`, `7dfab75`, `c6efc45`, `5155919`, `15adc72`). The diagram got a structural check only (no Mermaid renderer here). No helper agents. I did not push.
+- **Files changed:** `docs/architecture-map.md`, `docs/adr/0001-python-standard-library.md`, `docs/adr/0002-session-claude-detects.md`, `docs/adr/0003-project-json-store.md`, `docs/features/_scaffold/tasks.json`, this log entry.
+- **Where it stands:** done: foundation fixed, no plugin code written yet. The work log entries are not committed.

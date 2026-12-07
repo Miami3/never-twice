@@ -1,0 +1,5 @@
+- **Their words:**
+  - `/sdd:interview`
+- **What I did:** I read the challenge README, the plugin manifests, the `check` and `try-plugin` scripts and the interview skill's style rules. I found no existing idea brief and no idea text in the command, so I asked the person to describe their idea in their own words. I did not write a brief or any settings, and used no helper agents.
+- **Files changed:** only this log entry.
+- **Where it stands:** waiting for them: the interview needs their raw idea before a brief can be started.

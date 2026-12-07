@@ -1,0 +1,8 @@
+- **Their words:**
+  - `/sdd:roadmap`
+  - Answers they picked from my multiple-choice questions (option labels as I wrote them):
+    - Steps: "Keep all 8 (Recommended)"
+    - Order: "Serial as drafted (Recommended)"
+- **What I did:** I read the idea brief, architecture map, decision records and scaffold tasks, and drafted eight steps, which they accepted in a serial order. I wrote the roadmap, checked its source anchors, links, zones and dates (the diagram was not rendered), and committed it as `12ca3f7`. No helper agents. I did not push.
+- **Files changed:** `docs/roadmap.md`, this log entry.
+- **Where it stands:** done: the next step is building the skeleton. The work log entries are not committed.

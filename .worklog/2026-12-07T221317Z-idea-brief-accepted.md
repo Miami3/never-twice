@@ -1,0 +1,14 @@
+- **Their words:**
+  - "when I am working on a project with multiple sessions it is annoying to repeat the tasks, practices, rules in every session. So I want to build a Claude code plugin with persisted and consisted memorize ability so each new session within the same project already has a set of guides, rules, laws and practices we agreed in previous sessions."
+  - Answers they picked from my multiple-choice questions (option labels as I wrote them):
+    - Capture: "Notice, then propose (Recommended)"
+    - Storage: "Plugin's own store"
+    - CLAUDE.md: "Propose edits there too (Recommended)"
+    - Location: "In the project, gitignored"
+    - Time: "6 to 12 hours"
+    - Scope: "All six, thin (Recommended)"
+    - Tasks: "Recurring how-tos"
+    - Confirm: "Accept, go to specify"
+- **What I did:** I interviewed them, checked the Claude Code memory docs for how path-scoped rules load, and wrote the idea brief from their answers. My critique of the direction was my own, with no helper agents. I created the sdd settings file (gitignored) and `.gitignore`, and committed the brief and `.gitignore` as `fa4ca96`. I did not push.
+- **Files changed:** `docs/idea-brief.md`, `.gitignore`, `.claude/sdd.local.md` (not committed), this log entry.
+- **Where it stands:** done: the interview ended `ready-for-specify`. The work log entries are not committed yet.

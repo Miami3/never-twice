@@ -1,0 +1,5 @@
+- **Their words:**
+  - `/sdd:scaffold`
+- **What I did:** I built the plugin skeleton: a SessionStart hook, a small store module that creates an empty self-ignoring store, smoke tests (seen failing first, then 3 passing on Python 3.9.6) and a conventions section in `CLAUDE.md`, with the work-log section unchanged. `claude plugin validate solution` passed with warnings. I ran one short headless session through `try-plugin` on a throwaway project and saw the hook succeed. I committed the skeleton as `8af28f4`. No helper agents. I did not push.
+- **Files changed:** `.gitignore`, `CLAUDE.md`, `solution/hooks/hooks.json`, `solution/nsit/__init__.py`, `solution/nsit/store.py`, `solution/scripts/session_start.py`, `solution/skills/.gitkeep`, `tests/test_smoke.py`, this log entry.
+- **Where it stands:** done: skeleton in place; next is specifying remember-and-recall. The secret check for saved items is not built yet. The work log entries are not committed.
